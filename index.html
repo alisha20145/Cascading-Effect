@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cascading Effect Project</title>
+
+<style>
+
+/* First rule for polygon */
+polygon {
+  fill: blue;
+  stroke: black;
+  stroke-width: 4;
+}
+
+/* Second rule for polygon (this will override the first one) */
+polygon {
+  fill: red;
+}
+
+/* First rule for rectangle */
+rect {
+  fill: green;
+}
+
+/* Second rule for rectangle (this overrides the first one) */
+rect {
+  fill: orange;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Cascading Effect Demo</h2>
+
+<svg width="400" height="250">
+  <polygon points="110,10 50,198 200,78 30,78 170,198" />
+</svg>
+
+<br><br>
+
+<svg width="400" height="250">
+  <rect width="300" height="150" />
+</svg>
+
+</body>
+</html>
